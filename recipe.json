@@ -1,0 +1,45 @@
+{
+  "id": "apick-html-to-pdf-maker",
+  "bin": "html-to-pdf-maker",
+  "title": "HTML → PDF 변환기",
+  "description": "HTML 문서(견적서·보고서 양식)를 PDF 로 바꿔 저장합니다.",
+  "usage": "<HTML 파일|-> ",
+  "input": {
+    "type": "text",
+    "normalize": "text"
+  },
+  "options": [
+    {
+      "name": "pagination",
+      "help": "쪽 나눔(1 사용)",
+      "default": "1"
+    }
+  ],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/html_to_pdf",
+      "params": {
+        "html": "{input}",
+        "pagination": "{opt.pagination}"
+      },
+      "output": "binary",
+      "saveExt": "pdf"
+    }
+  ],
+  "columns": [
+    {
+      "name": "저장 파일",
+      "path": [
+        "저장파일"
+      ]
+    },
+    {
+      "name": "크기(bytes)",
+      "path": [
+        "파일크기"
+      ],
+      "fmt": "num"
+    }
+  ]
+}

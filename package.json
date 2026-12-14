@@ -1,0 +1,25 @@
+{
+  "name": "apick-html-to-pdf-maker",
+  "version": "1.0.0",
+  "description": "HTML → PDF 변환기 — HTML 문서(견적서·보고서 양식)를 PDF 로 바꿔 저장합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "html-to-pdf-maker": "bin/html-to-pdf-maker.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/html-to-pdf-maker.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "pdf",
+    "html"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}

@@ -1,0 +1,30 @@
+{
+  "sampleKind": "text",
+  "sampleFile": "sample.txt",
+  "sampleText": "<html><body><h1>견적서</h1></body></html>",
+  "sampleOptions": {},
+  "mock": {
+    "/rest/html_to_pdf": {
+      "__binary": "JVBERi0xLjQgbW9jaw==",
+      "cost": 30
+    }
+  },
+  "expect": {
+    "크기(bytes)": 13
+  },
+  "expectedRows": [
+    {
+      "입력값": "<html><body><h1>견적서</h1></body",
+      "저장 파일": "out\\html-to-pdf-maker__html_body_h1_견적서_h1_body.pdf",
+      "크기(bytes)": 13,
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/html_to_pdf"
+  ],
+  "expectedFirstParams": {
+    "html": "<html><body><h1>견적서</h1></body></html>",
+    "pagination": "1"
+  }
+}
